@@ -1,3 +1,4 @@
+Print("Hello my first code")
 class Path():
     def __init__(self, path):
         self.path = path
